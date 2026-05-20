@@ -1,0 +1,18 @@
+---Relatorio de Vendas---
+           ---
+Total de pedidos: 10
+
+Total de clientes: 4
+
+Status de pedido: 
+   entregue: 5 pedidos 
+   pendente: 3 pedidos 
+   cancelado: 2 pedidos 
+
+Clientes notáveis: 
+  Distribuidora Sul: R$4650.00
+  Atacado MG: R$3280.00
+  Mercado Central: R$2268.00
+  Supermercado BH: R$2258.00
+
+       --- FIM ---

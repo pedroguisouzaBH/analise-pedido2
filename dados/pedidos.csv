@@ -1,0 +1,11 @@
+id,cliente,produto,quantidade,valor_unitario,status
+1,Supermercado BH,Arroz 5kg,100,12.50,entregue
+2,Atacado MG,Feijão 1kg,200,8.90,pendente
+3,Mercado Central,Açúcar 1kg,150,4.50,entregue
+4,Supermercado BH,Óleo 900ml,80,7.20,cancelado
+5,Atacado MG,Arroz 5kg,120,12.50,entregue
+6,Mercado Central,Feijão 1kg,90,8.90,pendente
+7,Distribuidora Sul,Açúcar 1kg,200,4.50,entregue
+8,Supermercado BH,Óleo 900ml,60,7.20,pendente
+9,Distribuidora Sul,Arroz 5kg,300,12.50,cancelado
+10,Mercado Central,Óleo 900ml,110,7.20,entregue
